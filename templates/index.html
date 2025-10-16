@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creamy D Donut</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="header">
+  <h1 class="logo">🍩 Creamy D Donut</h1>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/menu">Menu</a></li>
+    <li><a href="/order">Order</a></li>
+    <li><a href="/contact">Contact</a></li>
+  </ul>
+</header>
+
+
+    <section class="hero">
+        <h2>Savor the Sweetest Moments</h2>
+        <p>Discover handcrafted donuts bursting with flavor — made with love and joy.</p>
+        <a href="/order" class="btn">Order Now</a>
+    </section>
+
+    <section class="flavors">
+        <h2>Our Irresistible Flavors</h2>
+        <div class="flavor-grid">
+            <a href="/order?flavor=Glazed Classic" class="flavor-item fade-in">
+                <img src="{{ url_for('static', filename='aww.jpg') }}" alt="Glazed Classic">
+                <p>Glazed Classic</p>
+            </a>
+            <a href="/order?flavor=Strawberry Sprinkle" class="flavor-item fade-in">
+                <img src="{{ url_for('static', filename='awww.jpg') }}" alt="Strawberry Sprinkle">
+                <p>Strawberry Sprinkle</p>
+            </a>
+            <a href="/order?flavor=Cookies & Cream" class="flavor-item fade-in">
+                <img src="{{ url_for('static', filename='awwww.jpg') }}" alt="Cookies & Cream">
+                <p>Cookies & Cream</p>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Creamy D Donut. Sweetness crafted daily with love 💕</p>
+    </footer>
+</body>
+</html>

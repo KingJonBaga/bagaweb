@@ -1,0 +1,471 @@
+/* ===== General Styles ===== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff8f0, #fff0f5);
+    color: #111; /* Dark readable text */
+    animation: fadeBg 8s infinite alternate;
+}
+
+@keyframes fadeBg {
+    from { background: linear-gradient(135deg, #fff8f0, #fff0f5); }
+    to { background: linear-gradient(135deg, #fffdf7, #ffeef7); }
+}
+
+/* ===== Header ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #ffb6c1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: #111; /* Dark logo text */
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.7);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111; /* Dark text */
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #333;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #ffe4ec;
+    color: #111;
+    animation: fadeIn 2s ease-in;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: #ff85a2;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ff6f91;
+}
+
+/* ===== Flavors Section ===== */
+.flavors {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.flavors h2 {
+    color: #111;
+    font-size: 2rem;
+}
+
+.flavor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.flavor-item {
+    background: #fff;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: #111;
+    text-decoration: none;
+}
+
+.flavor-item img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.flavor-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.flavor-item p {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* ===== Order Page ===== */
+.order-page {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fff5f8;
+    color: #111;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: 50px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.order-page h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.order-form label {
+    text-align: left;
+    font-weight: 600;
+    color: #111;
+}
+
+.order-form input,
+.order-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.order-form button {
+    background-color: #ff85a2;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.order-form button:hover {
+    background-color: #ff6f91;
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffb6c1;
+    color: #111;
+    font-weight: 600;
+}
+
+/* ===== Animations ===== */
+.fade-in {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* About & Contact page styles */
+.page-content {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  color: #111;
+}
+
+.page-content h2 {
+  text-align: center;
+  color: #ff6b6b;
+  font-size: 2.8em;
+  margin-bottom: 25px;
+}
+
+.about-grid, .contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.about-text, .contact-info, .contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.mission-box {
+  background: #fff3e0;
+  border-left: 6px solid #ff9800;
+  padding: 25px 30px;
+  border-radius: 10px;
+  margin-top: 50px;
+}
+
+.mission-box h3 {
+  margin-top: 0;
+  color: #e65100;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+}
+
+.contact-form button {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #ff8e4d;
+}
+
+.contact-grid {
+  align-items: flex-start;
+}
+
+/* --- ABOUT PAGE STYLING --- */
+.about-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: linear-gradient(to right, #ffe1ec, #fff);
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.about-hero .hero-text {
+  flex: 1;
+  min-width: 280px;
+  color: #222;
+}
+
+.about-hero h2 {
+  color: #ff6b6b;
+  font-size: 2.5em;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  line-height: 1.8;
+  font-size: 1.1em;
+  max-width: 500px;
+}
+
+.about-hero .hero-image img {
+  width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.about-hero .hero-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Timeline section */
+.timeline {
+  background-color: #fff8f4;
+  padding: 60px 10%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  text-align: center;
+}
+
+.timeline-item h3 {
+  color: #ff6b6b;
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.timeline-item p {
+  color: #333;
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+/* Mission section */
+.mission-section {
+  padding: 60px 10%;
+  background-color: #ffe8cc;
+  text-align: center;
+  border-top: 5px solid #ff9a3c;
+}
+
+.mission-section h2 {
+  font-size: 2.2em;
+  color: #ff6b6b;
+  margin-bottom: 15px;
+}
+
+.mission-section p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #222;
+  line-height: 1.8;
+  font-size: 1.1em;
+}
+
+/* --- MENU PAGE STYLING --- */
+.menu-hero {
+  background: linear-gradient(135deg, #ffe6eb, #fff1d6);
+  text-align: center;
+  padding: 80px 20px;
+  color: #222;
+}
+
+.menu-hero h2 {
+  font-size: 2.8em;
+  color: #ff6b6b;
+  margin-bottom: 10px;
+}
+
+.menu-hero p {
+  font-size: 1.1em;
+  color: #333;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  padding: 60px 10%;
+  background-color: #fff;
+}
+
+.menu-item {
+  background: #fff8f4;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.menu-item img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.menu-item img:hover {
+  transform: scale(1.05);
+}
+
+.menu-item h3 {
+  color: #ff6b6b;
+  font-size: 1.4em;
+  margin-bottom: 10px;
+}
+
+.menu-item p {
+  color: #333;
+  font-size: 1em;
+  margin-bottom: 10px;
+}
+
+.menu-item .price {
+  display: inline-block;
+  background-color: #ff9a3c;
+  color: white;
+  font-weight: bold;
+  padding: 6px 15px;
+  border-radius: 25px;
+  font-size: 1em;
+}
+
+/* ===== Drinks Section ===== */
+.menu-drinks {
+  background: #fff8f4;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.menu-drinks h2 {
+  color: #ff6b6b;
+  font-size: 2.4em;
+  margin-bottom: 40px;
+}
+
+/* ===== Fix Donut & Drink Image Sizes ===== */
+.menu-item img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: block;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Remove blue underline from menu links */
+.menu-item a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.menu-item a:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Donuts - Creamy D Donut</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script>
+    // Redirect if user not logged in
+    document.addEventListener("DOMContentLoaded", function() {
+      {% if not session.get('user_id') %}
+        alert("Please log in or register before placing an order!");
+        window.location.href = "/login";
+      {% endif %}
+    });
+
+    // Auto-update total price
+    function updateTotal() {
+      const qty = document.getElementById('qty').value;
+      const price = document.getElementById('price').value;
+      const total = qty * price;
+      document.getElementById('total').textContent = '₱' + total.toFixed(2);
+    }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">🍩 Creamy D Donut</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/menu">Menu</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="order-page fade-in">
+    <h2>Place Your Order</h2>
+
+    {% if flavor %}
+      <div class="selected-item">
+        <img src="{{ url_for('static', filename='images/' + image) }}" alt="{{ flavor }}">
+        <h3>{{ flavor }}</h3>
+        <p class="price">₱{{ price }}</p>
+      </div>
+    {% else %}
+      <p>Please select a donut flavor from the <a href="/menu">menu</a> first.</p>
+    {% endif %}
+
+    <form action="/order" method="post" class="order-form">
+      <input type="hidden" name="flavor" value="{{ flavor }}">
+      <input type="hidden" id="price" name="price" value="{{ price }}">
+
+      <label for="qty">Quantity:</label>
+      <input type="number" id="qty" name="qty" min="1" value="1" required oninput="updateTotal()">
+
+      <p><strong>Total:</strong> <span id="total">₱{{ price }}</span></p>
+
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="text" id="phone" name="phone" placeholder="09XXXXXXXXX" required>
+
+      <label for="pickup">Pickup or Delivery:</label>
+      <select id="pickup" name="pickup">
+        <option value="pickup">Pickup</option>
+        <option value="delivery">Delivery</option>
+      </select>
+
+      <button type="submit" class="btn">Confirm Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Creamy D Donut</p>
+  </footer>
+</body>
+</html>

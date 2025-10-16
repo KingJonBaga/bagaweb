@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Creamy D Donut</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <header class="header">
+    <h1 class="logo">🍩 Creamy D Donut</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/menu" class="active">Menu</a></li>
+        <li><a href="/order">Order</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="menu-hero">
+    <h2>Our Irresistible Menu</h2>
+    <p>Freshly baked donuts and delightful drinks made with love 💕</p>
+  </section>
+
+  <!-- 🍩 Donut Menu -->
+  <section class="menu-grid">
+    {% set donuts = [
+      {'name':'Classic Glazed','price':35,'img':'aww.jpg','desc':'Soft, sweet, and coated in a sugary glaze.'},
+      {'name':'Chocolate Frosted','price':40,'img':'waw.jpg','desc':'Rich chocolate icing with a smooth, sweet finish.'},
+      {'name':'Strawberry Sprinkles','price':45,'img':'awww.jpg','desc':'Pink strawberry glaze topped with colorful sprinkles.'},
+      {'name':'Cookies & Cream','price':50,'img':'awwww.jpg','desc':'Vanilla donut topped with crushed cookies.'},
+      {'name':'Matcha Delight','price':55,'img':'as.jpg','desc':'Green tea frosting with creamy filling inside.'},
+      {'name':'Caramel Bliss','price':50,'img':'ass.webp','desc':'Soft caramel drizzle on warm golden dough.'}
+    ] %}
+    {% for d in donuts %}
+    <div class="menu-item">
+      <a href="{{ url_for('order', flavor=d.name, price=d.price) }}">
+        <img src="{{ url_for('static', filename=d.img) }}" alt="{{ d.name }}">
+        <h3>{{ d.name }}</h3>
+      </a>
+      <p>{{ d.desc }}</p>
+      <span class="price">₱{{ d.price }}</span>
+    </div>
+    {% endfor %}
+  </section>
+
+  <!-- 🥤 Drinks Menu -->
+  <section class="menu-drinks">
+    <h2>Refreshing Drinks 🥤</h2>
+    <div class="menu-grid">
+      {% set drinks = [
+        {'name':'Hot Coffee','price':60,'img':'c.jpg','desc':'Freshly brewed Arabica coffee with a smooth aroma.'},
+        {'name':'Iced Coffee','price':70,'img':'cc.jpg','desc':'Cold, energizing, and perfectly balanced sweetness.'},
+        {'name':'Milk Tea','price':80,'img':'t.png','desc':'Sweet, creamy, and served with chewy pearls.'},
+        {'name':'Hot Chocolate','price':65,'img':'ad.jpg','desc':'Rich cocoa with a touch of whipped cream.'}
+      ] %}
+      {% for d in drinks %}
+      <div class="menu-item">
+        <a href="{{ url_for('order', flavor=d.name, price=d.price) }}">
+          <img src="{{ url_for('static', filename=d.img) }}" alt="{{ d.name }}">
+          <h3>{{ d.name }}</h3>
+        </a>
+        <p>{{ d.desc }}</p>
+        <span class="price">₱{{ d.price }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Creamy D Donut. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

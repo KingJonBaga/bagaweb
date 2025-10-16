@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Creamy D Donut</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">🍩 Creamy D Donut</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about" class="active">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero / Story Section -->
+  <section class="about-hero">
+    <div class="hero-text">
+      <h2>The Creamy D Donut Story</h2>
+      <p>
+        What started as a sweet dream in a small kitchen turned into a passion that spread smiles across town.
+        Creamy D Donut was built on the belief that happiness can come in the form of a warm, soft, and creamy donut.
+      </p>
+    </div>
+    <div class="hero-image">
+      <img src="{{ url_for('static', filename='aww.jpg') }}" alt="Creamy Donuts Bowl">
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <section class="timeline">
+    <div class="timeline-item">
+      <h3>2018</h3>
+      <p>Our humble beginnings — the first batch of Creamy D Donuts was baked and shared with friends and family.</p>
+    </div>
+    <div class="timeline-item">
+      <h3>2020</h3>
+      <p>We opened our first donut shop in the heart of the city — serving freshly glazed donuts daily.</p>
+    </div>
+    <div class="timeline-item">
+      <h3>2024</h3>
+      <p>Our donuts reached new fans online, spreading sweetness far and wide through delivery and events.</p>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section class="mission-section">
+    <h2>Our Mission</h2>
+    <p>
+      To craft the perfect donut that brings a smile with every bite — made with care, creativity, and the creamiest flavors around.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Creamy D Donut | Made with love and sugar 💕</p>
+  </footer>
+</body>
+</html>

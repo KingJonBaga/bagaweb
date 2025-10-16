@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Creamy D Donut</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">🍩 Creamy D Donut</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-content fade-in">
+    <h2>Get in Touch</h2>
+    <p>We’d love to hear from you! Whether you have a question, want to place a custom order, or just say hello — we’re all ears 🍩</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p><strong>📞 Phone:</strong> 09270189402</p>
+        <p><strong>📧 Email:</strong> <a href="mailto:CreamyDDonut@gmail.com">CreamyDDonut@gmail.com</a></p>
+        <p><strong>📍 Address:</strong> Sweet Street, Donut City, Philippines</p>
+      </div>
+
+      <div class="contact-form">
+        <h3>Send us a Message</h3>
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Creamy D Donut. Let’s stay sweet together 💕</p>
+  </footer>
+</body>
+</html>
